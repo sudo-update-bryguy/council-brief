@@ -4,7 +4,7 @@
 
 Local government meetings are public and recorded, but almost nobody watches them. They run 45–70 minutes and most get under 100 views. Paid services already sell AI summaries of these same meetings, with full transcripts and alerts locked behind a subscription. council-brief does the same job for free, in the open.
 
-> 🛠️ **Status:** maintained. New meetings are added as they're posted, and bugs are fixed as they turn up; new features wait until donations cover them (see "Support and costs"). The pipeline finds new meetings, transcribes them on a local GPU, summarizes them with a free local model, scores them against answer keys built from the official minutes, and publishes them to a free static website: **[sudo-update-bryguy.github.io/council-brief](https://sudo-update-bryguy.github.io/council-brief/)**.
+> **Status:** maintained. New meetings are added as they're posted, and bugs are fixed as they turn up; new features wait until donations cover them (see "Support and costs"). The pipeline finds new meetings, transcribes them on a local GPU, summarizes them with a free local model, scores them against answer keys built from the official minutes, and publishes them to a free static website: **[sudo-update-bryguy.github.io/council-brief](https://sudo-update-bryguy.github.io/council-brief/)**.
 
 ## Meetings covered
 
