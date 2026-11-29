@@ -4,7 +4,7 @@
 
 Local government meetings are public and recorded, but almost nobody watches them. They run 45–70 minutes and most get under 100 views. Paid services already sell AI summaries of these same meetings, with full transcripts and alerts locked behind a subscription. council-brief does the same job for free, in the open.
 
-> 🚧 **Status:** in active development. The pipeline finds new meetings, transcribes them on a local GPU, summarizes them with a free local model, scores them against answer keys built from the official minutes, and publishes them to a free static website: **[sudo-update-bryguy.github.io/council-brief](https://sudo-update-bryguy.github.io/council-brief/)**.
+> 🛠️ **Status:** maintained. New meetings are added as they're posted, and bugs are fixed as they turn up; new features wait until donations cover them (see "Support and costs"). The pipeline finds new meetings, transcribes them on a local GPU, summarizes them with a free local model, scores them against answer keys built from the official minutes, and publishes them to a free static website: **[sudo-update-bryguy.github.io/council-brief](https://sudo-update-bryguy.github.io/council-brief/)**.
 
 ## Meetings covered
 
@@ -153,7 +153,7 @@ At ~20x real time, a full 45-minute meeting transcribes in a little over 2 minut
 - [ ] ~~Keyword email alerts (no account required)~~ Dropped from the free version: doing it right costs money (see "Email alerts cost money" below). Listed on the [support page](https://sudo-update-bryguy.github.io/council-brief/support.html) as a funded upgrade.
 - [ ] Switch summaries to Claude once donations cover it (the backend is built; see "Support and costs")
 - [x] File each summary under the meeting's agenda items, found where the chair announces them on the recording
-- [ ] "Ask the meeting": chat answers with timestamp sources
+- [ ] ~~"Ask the meeting": chat answers with timestamp sources~~ Out of scope until donations cover a year of the project's costs. Like email alerts, it can't run on a free static site: each question has to go to an AI model through a small server that keeps the API key private, and that costs money per question.
 - [ ] Grow the answer key to more meetings (built from official minutes)
 - [x] Link the official agenda, packet, and minutes in every summary, and report when minutes are posted
 - [x] Show the official result next to the recording's: "3-1, as heard on the recording" / "Official minutes: passed 4-1 (Bill Barber voted no)"
